@@ -1,3 +1,4 @@
+## Purpose & Description
 Map generation is handled by the Map Generator Entity/Prefab.
 
 The Map Generator Component has two purposes.
